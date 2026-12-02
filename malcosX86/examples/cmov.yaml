@@ -1,0 +1,72 @@
+---
+"avg_mem_accesses": !!int "4"
+"contract_cand": []
+"contract_execution_clause":
+- "cond"
+"contract_observation_clause": "param"
+"executor_mode": "TSC"
+"core_file": "./malcosX86/malcos/core_files/core-fast-target.rkt"
+"contract_target": []
+"analyser": "chi2"
+"input_gen_entropy_bits": !!int "3"
+"synth_depth": !!int "3"
+"positive_examples": 100
+"input_gen_seed": !!int "1"
+"instruction_categories":
+- "BASE-NOP"
+- "BASE-BINARY"
+# - BASE-BITBYTE
+- "BASE-CMOV"
+# - BASE-COND_BR
+# - BASE-CONVERT
+# - BASE-DATAXFER
+# - BASE-FLAGOP
+# - BASE-LOGICAL
+# - BASE-MISC
+# - BASE-NOP
+# - BASE-POP
+# - BASE-PUSH
+# - BASE-SEMAPHORE
+# - BASE-SETCC
+# - BASE-STRINGOP
+"instruction_blocklist":
+- "div"
+- "idiv"
+- "mul"
+- "imul"
+- "adc"
+- "add"
+- "dec"
+- "inc"
+- "neg"
+- "sbb"
+- "sub"
+- "lock adc"
+- "lock add"
+- "lock dec"
+- "lock inc"
+- "lock neg"
+- "lock sbb"
+- "lock sub"
+"max_bb_per_function": !!int "1"
+"min_bb_per_function": !!int "1"
+"model_max_nesting": !!int "20"
+"program_size": !!int "7"
+"program_generator_seed": !!int "1"
+"x86_executor_enable_ssbp_patch": !!bool "true"
+"x86_disable_div64": !!bool "false"
+"log_file": "./results/execution-time.log"
+"reset_cand_limit": !!int "50"
+"enable_priming": !!bool "true"
+"enable_fast_path_model": !!bool "false"
+"executor_sample_sizes": 
+- 50
+- 100
+- 500
+- 1000
+"logging_modes":
+- "dbg_timestamp"
+- "info"
+- "stat"
+...
+
