@@ -1,0 +1,66 @@
+commands:
+  - dir: ct
+    runs:
+#      - name: c1p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 1  -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 1 -synth_w_pex 10 -synth_eval 50 -synth_d 1 -synth_gt mem_address_pc -frs"
+#      - name: c10p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 10 -synth_eval 50 -synth_d 1 -synth_gt mem_address_pc -frs"
+      - name: c10p20
+        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 20 -synth_eval 50 -synth_d 1 -synth_gt mem_address_pc -frs"
+#      - name: c10p30
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 30 -synth_eval 50 -synth_d 1 -synth_gt mem_address_pc -frs"
+#      - name: c20p40
+#        cmd: "./scamv_buildheap.sh -i 100 -t 20 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 20 -synth_w_pex 40 -synth_eval 50 -synth_d 1 -synth_gt mem_address_pc -frs"
+
+  - dir: tagidx
+    runs:
+#      - name: c1p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 1  -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 1 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt cache_tag_index_pc -frs"
+#      - name: c10p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt cache_tag_index_pc -frs"
+      - name: c10p20
+        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 20 -synth_eval 50 -synth_d 2 -synth_gt cache_tag_index_pc -frs"
+#      - name: c10p30
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 30 -synth_eval 50 -synth_d 2 -synth_gt cache_tag_index_pc -frs"
+#      - name: c20p40
+#        cmd: "./scamv_buildheap.sh -i 100 -t 20 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 20 -synth_w_pex 40 -synth_eval 50 -synth_d 2 -synth_gt cache_tag_index_pc -frs"
+
+  - dir: rfc
+    runs:
+#      - name: c1p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 1  -sz 5 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 1 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt rfc -frs"
+#      - name: c10p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 5 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt rfc -frs"
+      - name: c10p20
+        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 5 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 20 -synth_eval 50 -synth_d 2 -synth_gt rfc -frs"
+#      - name: c10p30
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 5 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 30 -synth_eval 50 -synth_d 2 -synth_gt rfc -frs"
+#      - name: c20p40
+#        cmd: "./scamv_buildheap.sh -i 100 -t 20 -sz 5 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 20 -synth_w_pex 40 -synth_eval 50 -synth_d 2 -synth_gt rfc -frs"
+
+  - dir: mul
+    runs:
+#      - name: c1p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 1  -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 1 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt mul -frs"
+#      - name: c10p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt mul -frs"
+      - name: c10p20
+        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 20 -synth_eval 50 -synth_d 2 -synth_gt mul -frs"
+#      - name: c10p30
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 30 -synth_eval 50 -synth_d 2 -synth_gt mul -frs"
+#      - name: c20p40
+#        cmd: "./scamv_buildheap.sh -i 100 -t 20 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 20 -synth_w_pex 40 -synth_eval 50 -synth_d 2 -synth_gt mul -frs"
+
+  - dir: silstore
+    runs:
+#      - name: c1p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 1  -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 1 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt silent_store -frs"
+#      - name: c10p10
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 10 -synth_eval 50 -synth_d 2 -synth_gt silent_store -frs"
+      - name: c10p20
+        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 20 -synth_eval 50 -synth_d 2 -synth_gt silent_store -frs"
+#      - name: c10p30
+#        cmd: "./scamv_buildheap.sh -i 100 -t 10 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 10 -synth_w_pex 30 -synth_eval 50 -synth_d 2 -synth_gt silent_store -frs"
+#      - name: c20p40
+#        cmd: "./scamv_buildheap.sh -i 100 -t 20 -sz 15 -gen qc -genpar control_rand -om synth --hw_obs_model hw_cache_tag_index -obs_synth -synth_cex 20 -synth_w_pex 40 -synth_eval 50 -synth_d 2 -synth_gt silent_store -frs"
+

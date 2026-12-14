@@ -1,0 +1,1 @@
+Exception: test-error: This is a manually raised exception.

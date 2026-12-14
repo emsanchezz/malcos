@@ -1,0 +1,12 @@
+.../src/tools/synth/rosette/test_bir_synth/test1.rkt:4113:0
+(define myexpr
+  (BEXP
+   (BExp_BinExp
+    BIExp_RightShift
+    (OPERAND 1)
+    (BExp_Const (bv #x0000000000000008 64)))))
+.../src/tools/synth/rosette/test_bir_synth/test1.rkt:4115:0
+(define idx 5)
+Address:
+(bv #x0000000000400014 64)
+DEBUG INFO
