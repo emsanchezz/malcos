@@ -1,0 +1,36 @@
+analyser: synth
+avg_mem_accesses: 6
+contract_cand: 
+- '(IF (BOOL #t) (REG 7))'
+contract_execution_clause:
+- seq
+contract_observation_clause: param
+contract_target:
+- '(IF (AND (AND (EQ (OPERAND-TYPE 0) (BS (bv #x0000000000000001 64))) (OR (EQ (OPERAND-ACCESS
+  0) (BS (bv #x0000000000000016 64)))(EQ (OPERAND-ACCESS 0) (BS (bv #x0000000000000017
+  64))))) (EQ (POST-OPERAND-VALUE 0) (BS (bv #x0000000000000000 64)))) (REG 7))'
+core_file: ./core_files/core-fast-target.rkt
+enable_priming: false
+executor: contract_executor
+executor_sample_sizes:
+- 50
+input_gen_entropy_bits: 8
+instruction_categories:
+- BASE-BINARY
+- BASE-DATAXFER
+- BASE-POP
+- BASE-PUSH
+- BASE-COND_BR
+log_file: ./results/testing/time/execution-time-rfc-1000.log
+max_bb_per_function: 2
+min_bb_per_function: 1
+model_max_nesting: 20
+or_depth: 1
+positive_examples: 100
+program_generator_seed: 687532
+program_size: 8
+random_positive_examples: 0
+reset_cand_limit: 500
+synth_depth: 2
+tc_validation_set_dir: ./results/arch-evaluation/tcs
+x86_executor_enable_ssbp_patch: true

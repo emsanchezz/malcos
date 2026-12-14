@@ -1,0 +1,44 @@
+analyser: synth
+avg_mem_accesses: 6
+contract_cand: 
+- '(IF (BOOL #t) (REG 7))'
+contract_execution_clause:
+- seq
+contract_observation_clause: param
+contract_target:
+- '(IF (AND (AND (EQ (OPERAND-TYPE 1)(BS(bv #x0000000000000002 64)))(EQ(OPERAND-ACCESS
+  1)(BS(bv #x0000000000000015 64))))(EQ(OPERAND-ACCESS 0)(BS(bv #x0000000000000016
+  64))))(SLIDE 8 63 (OPERAND-VALUE 1)))'
+- '(IF (AND (EQ (OPERAND-TYPE 0)(BS(bv #x0000000000000002 64)))(OR (EQ(OPERAND-ACCESS
+  0)(BS(bv #x0000000000000016 64)))(EQ(OPERAND-ACCESS 0)(BS(bv #x0000000000000017
+  64)))))(SLIDE 8 63 (OPERAND-VALUE 0)))'
+core_file: ./core_files/core-fast-target.rkt
+enable_fast_path_model: false
+enable_priming: false
+executor: contract_executor
+executor_sample_sizes:
+- 10
+input_gen_entropy_bits: 15
+instruction_categories:
+- BASE-BINARY
+- BASE-DATAXFER
+- BASE-POP
+- BASE-PUSH
+- BASE-COND_BR
+log_file: ./results/testing/time/execution-time-tagIdx-1000.log
+logging_modes:
+- dbg_timestamp
+- info
+- stat
+max_bb_per_function: 2
+min_bb_per_function: 1
+model_max_nesting: 20
+or_depth: 1
+positive_examples: 100
+program_generator_seed: 364274
+program_size: 7
+random_positive_examples: 0
+reset_cand_limit: 500
+synth_depth: 3
+tc_validation_set_dir: ./results/arch-evaluation/tcs
+x86_executor_enable_ssbp_patch: true
