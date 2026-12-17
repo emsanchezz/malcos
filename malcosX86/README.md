@@ -24,7 +24,10 @@ pip install -r malcosX86/requirements.txt
 ```
 Revizor is vendored in `malcosX86/malcos/revizor`, so it does not need to be installed separately.
 
-### 3. Install the Revizor executor
+### 3. Install the Revizor executor (hardware only)
+
+For the [software-only example](#5-software-only-example), skip this step and continue with step 4.
+
 ```bash
 # building a kernel module requires kernel headers
 sudo apt-get install linux-headers-$(uname -r)
@@ -43,7 +46,30 @@ python3 malcosX86/malcos.py download_spec -a x86-64 \
     -o malcosX86/malcos/x86/isa_spec/base.json
 ```
 
-### 5. Example of use
+### 5. Software-only example
+
+Run this example from the repository root after steps 1, 2 and 4.
+The [configuration](examples/software.yaml) uses `contract_executor` to simulate
+the observations specified by `contract_target`. MALCOS starts with a candidate
+that observes register 7 and tries to refine it using generated programs.
+This run makes no hardware measurements and requires no kernel module.
+
+```bash
+mkdir -p results
+python3 malcosX86/malcos.py synth \
+    -c malcosX86/examples/software.yaml \
+    -s malcosX86/malcos/x86/isa_spec/base.json \
+    -i 10 -n 5 -w ./results/software
+```
+
+Look for `[+] Latest contract:` in the terminal and inspect
+`results/software/contract-cand.out`. This small run demonstrates the workflow.
+The resulting candidate can differ from the target.
+
+### 6. Hardware example
+
+Complete step 3 before running this example.
+
 MALCOS resolves its internal files relative to the repository root, so run it from there:
 ```bash
 python3 malcosX86/malcos.py synth \
